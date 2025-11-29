@@ -1,0 +1,228 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --accent-color: #000000;
+  --border-width: 3px;
+  --shadow-offset: 4px;
+  --font-main: 'Courier New', Courier, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+}
+
+.app-container.extension-mode {
+  width: 400px;
+  min-height: auto;
+  padding: 1rem;
+  justify-content: flex-start;
+}
+
+.app-container.extension-mode .logo {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.app-container.extension-mode .retro-card {
+  padding: 1rem;
+}
+
+/* Typography */
+.logo {
+  font-size: 4rem;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  border: var(--border-width) solid var(--text-color);
+  padding: 0.5rem 1.5rem;
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--text-color);
+  background: #fff;
+}
+
+/* Brutalist Card */
+.retro-card {
+  background: #fff;
+  border: var(--border-width) solid var(--text-color);
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--text-color);
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+  transition: transform 0.2s ease;
+}
+
+/* Inputs & Buttons */
+.input-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 1rem;
+  font-family: var(--font-main);
+  font-size: 1rem;
+  border: var(--border-width) solid var(--text-color);
+  border-radius: 0;
+  outline: none;
+  background: #fff;
+  color: var(--text-color);
+  box-shadow: 2px 2px 0 var(--text-color);
+}
+
+input[type="text"]:focus {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--text-color);
+}
+
+.retro-btn {
+  padding: 1rem 2rem;
+  font-family: var(--font-main);
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  background: var(--text-color);
+  color: #fff;
+  border: var(--border-width) solid var(--text-color);
+  cursor: pointer;
+  box-shadow: 2px 2px 0 #fff, 4px 4px 0 var(--text-color);
+  transition: all 0.2s ease;
+}
+
+.retro-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 2px 2px 0 #fff, 6px 6px 0 var(--text-color);
+}
+
+.retro-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #fff, 2px 2px 0 var(--text-color);
+}
+
+.retro-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Landing Page */
+.landing-container {
+  text-align: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-color);
+  z-index: 10;
+}
+
+.landing-title {
+  font-size: 5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+.landing-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  max-width: 500px;
+}
+
+.get-started-btn {
+  font-size: 1.5rem;
+  padding: 1.5rem 3rem;
+  background: #fff;
+  color: var(--text-color);
+  border: 4px solid var(--text-color);
+  box-shadow: 8px 8px 0 var(--text-color);
+}
+
+.get-started-btn:hover {
+  box-shadow: 12px 12px 0 var(--text-color);
+  transform: translate(-4px, -4px);
+}
+
+/* Results */
+.result-card {
+  margin-top: 2rem;
+  border: var(--border-width) solid var(--text-color);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--text-color);
+}
+
+.verdict-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  border: 2px solid var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.verdict-true {
+  background: #fff;
+  color: var(--text-color);
+}
+
+.verdict-false {
+  background: var(--text-color);
+  color: #fff;
+}
+
+.verdict-mixed {
+  background: #ddd;
+  color: var(--text-color);
+}
+
+.verdict-unverified {
+  background: #fff;
+  border-style: dashed;
+}
+
+.loader {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

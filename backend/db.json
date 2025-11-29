@@ -1,0 +1,81 @@
+{
+  "history": [
+    {
+      "_id": "1764396093470",
+      "claim": "दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस, कई उड़ानें प्रभावित एयरबस कंपनी दुनिया भर के 6 हजार विमानों का सॉफ्टवेयर बदलने जा रही है, जिससे कई उड़ानें प्रभावित हो सकती हैं। कंपनी का कहना है कि यह कदम विमानों की सुरक्षा बढ़ाने के लिए उठाया जा रहा है। उड़ानों में देरी या रद्द होने की आशंका है, इसलिए यात्रियों को अपनी उड़ान की स्थिति जांचने की सलाह दी जाती है। एयरबस ने असुविधा के लिए खेद जताया है। 6000 से ज्यादा उड़ाने होंगी प्रभावित। फाइल फोटो एयरबस 6 हजार विमानों का सॉफ्टवेयर बदलेगा एय",
+      "verdict": "True",
+      "confidence": 95,
+      "explanation": "The claim accurately reflects the evidence, which confirms that Airbus is updating software on over 6,000 aircraft worldwide to enhance safety due to solar radiation risks, potentially causing flight disruptions. The details about flight delays, cancellations, and advisories for passengers are all supported by the source.",
+      "evidence_snippet": "Source: सूरज की किरणों से उड़ानों पर संकट, दुनियाभर के 6 हजार विमानों में ... (https://www.jagran.com/world/other-airbus-software-update-6000-planes-affected-globally-expected-major-flights-disruptions-40055273.html)\nContent: सूरज की किरणों से उड़ानों पर संकट, दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस\n\nएयरबस कंपनी दुनिया भर के 6 हजार विमानों का सॉफ्टवेयर बदलने जा रही है, जिससे कई उड़ानें प्रभावित हो सकती हैं। कंपनी का कहना है कि यह कदम विमानों की सुरक्षा बढ़ाने के लिए उठाया जा रहा है...",
+      "source": "FEZI",
+      "hasImage": false,
+      "timestamp": "2025-11-29T06:01:33.470Z"
+    },
+    {
+      "_id": "1764395999727",
+      "claim": "दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस, कई उड़ानें प्रभावित एयरबस कंपनी दुनिया भर के 6 हजार विमानों का सॉफ्टवेयर बदलने जा रही है, जिससे कई उड़ानें प्रभावित हो सकती हैं। कंपनी का कहना है कि यह कदम विमानों की सुरक्षा बढ़ाने के लिए उठाया जा रहा है। उड़ानों में देरी या रद्द होने की आशंका है, इसलिए यात्रियों को अपनी उड़ान की स्थिति जांचने की सलाह दी जाती है। एयरबस ने असुविधा के लिए खेद जताया है। 6000 से ज्यादा उड़ाने होंगी प्रभावित। फाइल फोटो एयरबस 6 हजार विमानों का सॉफ्टवेयर बदलेगा एय",
+      "verdict": "True",
+      "confidence": 95,
+      "explanation": "The claim accurately reflects the evidence, which confirms that Airbus will update software in over 6,000 aircraft globally, potentially affecting many flights and causing delays or cancellations, with the company citing safety as the reason for the update.",
+      "evidence_snippet": "Source: दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस, कई उड़ानें प्रभावित (https://www.jagran.com/world/other-airbus-software-update-6000-planes-affected-globally-expected-major-flights-disruptions-40055273.html?utm_source=article_detail&utm_medium=CRE&utm_campaign=latestnews_CRE)\nContent: सूरज की किरणों से उड़ानों पर संकट, दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस\n\nएयरबस कंपनी दुनिया भर के 6 हजार विमानों का सॉफ्टवेयर बदलने जा रही है, जिससे कई उड़ानें प्रभावित हो सकती हैं। क...",
+      "source": "FEZI",
+      "hasImage": false,
+      "timestamp": "2025-11-29T05:59:59.727Z"
+    },
+    {
+      "_id": "1764395885115",
+      "claim": "दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस, कई उड़ानें प्रभावित एयरबस कंपनी दुनिया भर के 6 हजार विमानों का सॉफ्टवेयर बदलने जा रही है, जिससे कई उड़ानें प्रभावित हो सकती हैं। कंपनी का कहना है कि यह कदम विमानों की सुरक्षा बढ़ाने के लिए उठाया जा रहा है। उड़ानों में देरी या रद्द होने की आशंका है, इसलिए यात्रियों को अपनी उड़ान की स्थिति जांचने की सलाह दी जाती है। एयरबस ने असुविधा के लिए खेद जताया है। 6000 से ज्यादा उड़ाने होंगी प्रभावित। फाइल फोटो एयरबस 6 हजार विमानों का सॉफ्टवेयर बदलेगा एय",
+      "verdict": "True",
+      "confidence": 95,
+      "explanation": "The claim accurately reflects the evidence, which confirms that Airbus will update software in over 6,000 aircraft globally, potentially affecting many flights, with the aim of enhancing safety. The details about flight delays, cancellations, and advisories to passengers are also consistent with the provided source.",
+      "evidence_snippet": "Source: दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस, कई उड़ानें प्रभावित (https://www.jagran.com/world/other-airbus-software-update-6000-planes-affected-globally-expected-major-flights-disruptions-40055273.html?utm_source=article_detail&utm_medium=CRE&utm_campaign=latestnews_CRE)\nContent: सूरज की किरणों से उड़ानों पर संकट, दुनियाभर के 6 हजार विमानों में सॉफ्टवेयर बदलेगा एयरबस\n\nएयरबस कंपनी दुनिया भर के 6 हजार विमानों का सॉफ्टवेयर बदलने जा रही है, जिससे कई उड़ानें प्रभावित हो सकती हैं। क...",
+      "source": "FEZI",
+      "hasImage": false,
+      "timestamp": "2025-11-29T05:58:05.116Z"
+    },
+    {
+      "_id": "1764395155625",
+      "claim": "Analyze this screen content",
+      "verdict": "Mixed",
+      "confidence": 65,
+      "explanation": "The claim 'Analyze this screen content' is ambiguous and not directly supported by the evidence. While one source discusses AI tools analyzing video content, the other source is a meta-analysis of gender stereotyping in screen media, which does not directly address the claim. The evidence is fragmented and does not clearly verify the claim.",
+      "evidence_snippet": "Source: Looking for an AI tool that can \"watch\" video and provide analysis on ... (https://www.reddit.com/r/ChatGPTPro/comments/1i3qbog/looking_for_an_ai_tool_that_can_watch_video_and/)\nContent: Unofficial community for professional, advanced use of ChatGPT and modern LLMs. Share workflows, prompts, tools, and case studies that improve real work, study, and life—from business automation and coding to research, writing, and personal decision-making. Cross-model insights (Claude, Gemini, Grok, etc...",
+      "source": "FEZI",
+      "hasImage": true,
+      "timestamp": "2025-11-29T05:45:55.625Z"
+    },
+    {
+      "_id": "1764394890019",
+      "claim": "Analyze this screen content",
+      "verdict": "False",
+      "confidence": 95,
+      "explanation": "The claim 'Analyze this screen content' is not supported by the evidence, which consists of two unrelated sources discussing AI video analysis tools and gender stereotyping in media, neither of which provides content to analyze or directly relates to the claim.",
+      "evidence_snippet": "Source: Looking for an AI tool that can \"watch\" video and provide analysis on ... (https://www.reddit.com/r/ChatGPTPro/comments/1i3qbog/looking_for_an_ai_tool_that_can_watch_video_and/)\nContent: Unofficial community for professional, advanced use of ChatGPT and modern LLMs. Share workflows, prompts, tools, and case studies that improve real work, study, and life—from business automation and coding to research, writing, and personal decision-making. Cross-model insights (Claude, Gemini, Grok, etc...",
+      "source": "FEZI",
+      "hasImage": true,
+      "timestamp": "2025-11-29T05:41:30.019Z"
+    },
+    {
+      "_id": "1764394662270",
+      "claim": "Analyze this screen content",
+      "verdict": "Mixed",
+      "confidence": 65,
+      "explanation": "The claim 'Analyze this screen content' is partially supported by evidence discussing analysis of screen content, such as video analysis during meetings and media content analysis. However, the evidence is varied and does not consistently focus on the specific claim, leading to an uncertain and mixed verification.",
+      "evidence_snippet": "Source: Looking for an AI tool that can \"watch\" video and provide analysis on ... (https://www.reddit.com/r/ChatGPTPro/comments/1i3qbog/looking_for_an_ai_tool_that_can_watch_video_and/)\nSnippet: Jan 17, 2025 ... analyze content shared on screen during a meeting). I don't recall the specifics to understand how deep into the Copilot orchestration layer ...\n\nSource: \"A Content-Analytic Meta-Analysis of Gender Stereotyping in Screen ... (https://scholarsarchive.byu.edu/etd/7252/)\nSnippet: Apr 1, 201...",
+      "source": "FEZI",
+      "hasImage": true,
+      "timestamp": "2025-11-29T05:37:42.270Z"
+    },
+    {
+      "_id": "1764394460955",
+      "claim": "cow is green",
+      "verdict": "False",
+      "confidence": 95,
+      "explanation": "The claim 'cow is green' is false as none of the provided evidence supports the idea that cows are green. The term 'Green' in the sources refers to locations like Cow Green Reservoir or Green Bay, not the color of cows.",
+      "evidence_snippet": "Source: Cow Green Reservoir - Wikipedia (https://en.wikipedia.org/wiki/Cow_Green_Reservoir)\nSnippet: Cow Green Reservoir ... Cow Green Reservoir is a 2-mile (3 km) long water reservoir forming part of the border between the historic counties of Westmorland and ...\n\nSource: Smart Cow Yogurt Bar - Green Bay (https://smartcowyogurt.com/)\nSnippet: SMART COW is a great yogurt bar and I got 20% off for being a teacher! Plus I love that they donate so much to local schools! Fun atmosphere with a ton of...",
+      "source": "FEZI",
+      "hasImage": false,
+      "timestamp": "2025-11-29T05:34:20.955Z"
+    }
+  ]
+}
