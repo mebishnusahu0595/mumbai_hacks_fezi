@@ -451,22 +451,24 @@ function App() {
                 textTransform: 'uppercase',
                 letterSpacing: '4px',
                 textShadow: '4px 4px 0 rgba(255, 215, 0, 0.3)',
-                color: 'white'
+                color: '#FFFFFF !important',
+                fontFamily: 'var(--font-main)'
               }}>FEZI</h1>
               <p style={{ 
                 marginBottom: '1rem',
                 fontSize: '1.5rem',
                 letterSpacing: '2px',
                 fontWeight: 'bold',
-                color: 'white'
+                color: '#FFFFFF',
+                fontFamily: 'var(--font-main)'
               }}>THE TRUTH IS OUT THERE. WE FIND IT.</p>
               <p style={{ 
                 fontSize: '1.1rem', 
                 maxWidth: '800px', 
                 margin: '1.5rem auto 0', 
                 lineHeight: '1.8',
-                opacity: '0.95',
-                color: 'white'
+                color: '#FFFFFF',
+                fontFamily: 'var(--font-main)'
               }}>
                 Combat misinformation with AI-powered fact verification. FEZI uses advanced multimodal analysis, 
                 Google Fact Check Tools, and web scraping to deliver instant, accurate verdicts on any claim.
